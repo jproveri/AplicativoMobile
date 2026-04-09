@@ -1,0 +1,117 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginHorizontal="@dimen/spacing_small"
+    android:layout_marginVertical="4dp"
+    app:cardCornerRadius="12dp"
+    app:cardElevation="2dp"
+    app:strokeWidth="0dp">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="@dimen/spacing_medium">
+
+        <ImageView
+            android:id="@+id/img_carrinho_produto"
+            android:layout_width="56dp"
+            android:layout_height="56dp"
+            android:contentDescription="@string/desc_imagem_produto"
+            android:scaleType="fitCenter"
+            app:tint="@color/primary"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintBottom_toBottomOf="parent" />
+
+        <TextView
+            android:id="@+id/tv_carrinho_nome"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="@dimen/spacing_medium"
+            android:textSize="15sp"
+            android:textStyle="bold"
+            android:textColor="@color/text_primary"
+            android:maxLines="1"
+            android:ellipsize="end"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintStart_toEndOf="@id/img_carrinho_produto"
+            app:layout_constraintEnd_toStartOf="@id/btn_remover" />
+
+        <TextView
+            android:id="@+id/tv_carrinho_preco_unitario"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="@dimen/spacing_medium"
+            android:layout_marginTop="2dp"
+            android:textSize="13sp"
+            android:textColor="@color/text_secondary"
+            app:layout_constraintTop_toBottomOf="@id/tv_carrinho_nome"
+            app:layout_constraintStart_toEndOf="@id/img_carrinho_produto"
+            app:layout_constraintEnd_toStartOf="@id/btn_remover" />
+
+        <ImageButton
+            android:id="@+id/btn_diminuir"
+            android:layout_width="32dp"
+            android:layout_height="32dp"
+            android:layout_marginStart="@dimen/spacing_medium"
+            android:layout_marginTop="4dp"
+            android:background="@drawable/rounded_button_bg"
+            android:src="@drawable/ic_minus"
+            android:contentDescription="@string/diminuir_quantidade"
+            android:scaleType="centerInside"
+            android:padding="6dp"
+            app:layout_constraintTop_toBottomOf="@id/tv_carrinho_preco_unitario"
+            app:layout_constraintStart_toEndOf="@id/img_carrinho_produto" />
+
+        <TextView
+            android:id="@+id/tv_carrinho_quantidade"
+            android:layout_width="40dp"
+            android:layout_height="32dp"
+            android:gravity="center"
+            android:textSize="15sp"
+            android:textStyle="bold"
+            android:textColor="@color/text_primary"
+            app:layout_constraintTop_toTopOf="@id/btn_diminuir"
+            app:layout_constraintStart_toEndOf="@id/btn_diminuir" />
+
+        <ImageButton
+            android:id="@+id/btn_aumentar"
+            android:layout_width="32dp"
+            android:layout_height="32dp"
+            android:background="@drawable/rounded_button_bg"
+            android:src="@drawable/ic_plus"
+            android:contentDescription="@string/aumentar_quantidade"
+            android:scaleType="centerInside"
+            android:padding="6dp"
+            app:layout_constraintTop_toTopOf="@id/btn_diminuir"
+            app:layout_constraintStart_toEndOf="@id/tv_carrinho_quantidade" />
+
+        <TextView
+            android:id="@+id/tv_carrinho_total_item"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:textSize="15sp"
+            android:textStyle="bold"
+            android:textColor="@color/accent"
+            app:layout_constraintTop_toBottomOf="@id/btn_diminuir"
+            app:layout_constraintStart_toStartOf="@id/tv_carrinho_nome"
+            app:layout_constraintBottom_toBottomOf="parent" />
+
+        <ImageButton
+            android:id="@+id/btn_remover"
+            android:layout_width="36dp"
+            android:layout_height="36dp"
+            android:background="?attr/selectableItemBackgroundBorderless"
+            android:src="@drawable/ic_delete"
+            android:contentDescription="@string/remover_item"
+            android:scaleType="centerInside"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintEnd_toEndOf="parent" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+</com.google.android.material.card.MaterialCardView>

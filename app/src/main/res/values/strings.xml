@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Loja Info</string>
+    <string name="carrinho">Carrinho</string>
+    <string name="adicionar">Adicionar</string>
+    <string name="carrinho_vazio">Seu carrinho está vazio</string>
+    <string name="finalizar_compra">Finalizar Compra</string>
+    <string name="compra_sucesso">Compra realizada com sucesso!</string>
+    <string name="resumo_compra">Resumo da Compra</string>
+    <string name="voltar_inicio">Voltar ao Início</string>
+    <string name="desc_imagem_produto">Imagem do produto</string>
+    <string name="remover_item">Remover item</string>
+    <string name="diminuir_quantidade">Diminuir quantidade</string>
+    <string name="aumentar_quantidade">Aumentar quantidade</string>
+</resources>

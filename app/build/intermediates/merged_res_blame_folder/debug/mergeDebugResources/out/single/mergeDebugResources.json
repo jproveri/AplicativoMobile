@@ -1,0 +1,106 @@
+[
+    {
+        "merged": "com.example.lojainfo.app-debug-4:/layout_badge_cart_layout.xml.flat",
+        "source": "com.example.lojainfo.app-main-6:/layout/badge_cart_layout.xml"
+    },
+    {
+        "merged": "com.example.lojainfo.app-debug-4:/menu_menu_main.xml.flat",
+        "source": "com.example.lojainfo.app-main-6:/menu/menu_main.xml"
+    },
+    {
+        "merged": "com.example.lojainfo.app-debug-4:/layout_fragment_carrinho.xml.flat",
+        "source": "com.example.lojainfo.app-main-6:/layout/fragment_carrinho.xml"
+    },
+    {
+        "merged": "com.example.lojainfo.app-debug-4:/layout_item_resumo.xml.flat",
+        "source": "com.example.lojainfo.app-main-6:/layout/item_resumo.xml"
+    },
+    {
+        "merged": "com.example.lojainfo.app-debug-4:/drawable_ic_notebook.xml.flat",
+        "source": "com.example.lojainfo.app-main-6:/drawable/ic_notebook.xml"
+    },
+    {
+        "merged": "com.example.lojainfo.app-debug-4:/layout_activity_carrinho.xml.flat",
+        "source": "com.example.lojainfo.app-main-6:/layout/activity_carrinho.xml"
+    },
+    {
+        "merged": "com.example.lojainfo.app-debug-4:/drawable_ic_check_circle.xml.flat",
+        "source": "com.example.lojainfo.app-main-6:/drawable/ic_check_circle.xml"
+    },
+    {
+        "merged": "com.example.lojainfo.app-debug-4:/drawable_ic_cart.xml.flat",
+        "source": "com.example.lojainfo.app-main-6:/drawable/ic_cart.xml"
+    },
+    {
+        "merged": "com.example.lojainfo.app-debug-4:/drawable_ic_delete.xml.flat",
+        "source": "com.example.lojainfo.app-main-6:/drawable/ic_delete.xml"
+    },
+    {
+        "merged": "com.example.lojainfo.app-debug-4:/drawable_ic_monitor.xml.flat",
+        "source": "com.example.lojainfo.app-main-6:/drawable/ic_monitor.xml"
+    },
+    {
+        "merged": "com.example.lojainfo.app-debug-4:/drawable_badge_background.xml.flat",
+        "source": "com.example.lojainfo.app-main-6:/drawable/badge_background.xml"
+    },
+    {
+        "merged": "com.example.lojainfo.app-debug-4:/layout_activity_main.xml.flat",
+        "source": "com.example.lojainfo.app-main-6:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.example.lojainfo.app-debug-4:/drawable_ic_mouse.xml.flat",
+        "source": "com.example.lojainfo.app-main-6:/drawable/ic_mouse.xml"
+    },
+    {
+        "merged": "com.example.lojainfo.app-debug-4:/drawable_ic_teclado.xml.flat",
+        "source": "com.example.lojainfo.app-main-6:/drawable/ic_teclado.xml"
+    },
+    {
+        "merged": "com.example.lojainfo.app-debug-4:/mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "com.example.lojainfo.app-main-6:/mipmap-anydpi-v26/ic_launcher_round.xml"
+    },
+    {
+        "merged": "com.example.lojainfo.app-debug-4:/mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "com.example.lojainfo.app-main-6:/mipmap-anydpi-v26/ic_launcher.xml"
+    },
+    {
+        "merged": "com.example.lojainfo.app-debug-4:/drawable_ic_launcher_app.xml.flat",
+        "source": "com.example.lojainfo.app-main-6:/drawable/ic_launcher_app.xml"
+    },
+    {
+        "merged": "com.example.lojainfo.app-debug-4:/drawable_ic_plus.xml.flat",
+        "source": "com.example.lojainfo.app-main-6:/drawable/ic_plus.xml"
+    },
+    {
+        "merged": "com.example.lojainfo.app-debug-4:/layout_fragment_produto_list.xml.flat",
+        "source": "com.example.lojainfo.app-main-6:/layout/fragment_produto_list.xml"
+    },
+    {
+        "merged": "com.example.lojainfo.app-debug-4:/layout_activity_confirmacao.xml.flat",
+        "source": "com.example.lojainfo.app-main-6:/layout/activity_confirmacao.xml"
+    },
+    {
+        "merged": "com.example.lojainfo.app-debug-4:/layout_item_carrinho.xml.flat",
+        "source": "com.example.lojainfo.app-main-6:/layout/item_carrinho.xml"
+    },
+    {
+        "merged": "com.example.lojainfo.app-debug-4:/drawable_ic_minus.xml.flat",
+        "source": "com.example.lojainfo.app-main-6:/drawable/ic_minus.xml"
+    },
+    {
+        "merged": "com.example.lojainfo.app-debug-4:/drawable_rounded_button_bg.xml.flat",
+        "source": "com.example.lojainfo.app-main-6:/drawable/rounded_button_bg.xml"
+    },
+    {
+        "merged": "com.example.lojainfo.app-debug-4:/layout_item_produto.xml.flat",
+        "source": "com.example.lojainfo.app-main-6:/layout/item_produto.xml"
+    },
+    {
+        "merged": "com.example.lojainfo.app-debug-4:/drawable_ic_launcher_background.xml.flat",
+        "source": "com.example.lojainfo.app-main-6:/drawable/ic_launcher_background.xml"
+    },
+    {
+        "merged": "com.example.lojainfo.app-debug-4:/drawable_ic_launcher_foreground.xml.flat",
+        "source": "com.example.lojainfo.app-main-6:/drawable/ic_launcher_foreground.xml"
+    }
+]
